@@ -84,9 +84,9 @@ for (const [action, { state, success, failure }] of Object.entries(ACTIONS))
       expect(posted).toHaveLength(1);
       expect(posted[0].state).toBe(state);
       expect(posted[0].id).toBe(compactAddress);
-      expect(posted[0].body).toEqual(metadata);
-      expect(posted[0].body.publisher).toEqual(expect.objectContaining({ '@value': 'Typed publisher' }));
-      expect(posted[0].body['schema:isBasedOn']).toBe(fixture('datacite-template')['@id']);
+      expect(posted[0].body).toEqual({sourceArtifactId: posted[0].id, state, metadata});
+      expect(posted[0].body.metadata.publisher).toEqual(expect.objectContaining({ '@value': 'Typed publisher' }));
+      expect(posted[0].body.metadata['schema:isBasedOn']).toBe(fixture('datacite-template')['@id']);
     });
 
 for (const [action, { success, failure }] of Object.entries(ACTIONS))
@@ -109,7 +109,7 @@ for (const [action, { state, success }] of Object.entries(ACTIONS))
       const { open, send } = XMLHttpRequest.prototype;
       window.doiPosts = 0;
       XMLHttpRequest.prototype.open = function (method, url, ...rest) {
-        this.doiPost = method === 'POST' && String(url).includes('datacite/create-doi');
+        this.doiPost = method === 'POST' && String(url).includes('datacite/dois');
         return open.call(this, method, url, ...rest);
       };
       XMLHttpRequest.prototype.send = function (...rest) {

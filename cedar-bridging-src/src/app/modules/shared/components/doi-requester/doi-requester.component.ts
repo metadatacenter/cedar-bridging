@@ -75,12 +75,11 @@ export class DoiRequesterComponent implements OnDestroy{
   }
 
   private httpRequest(): Observable<any> {
-    const url = globalAppConfig.bridgeUrl + 'datacite/create-doi?source_artifact_id=' +
-      encodeURIComponent(resourceSelector(this.sourceArtifactId ?? '')) + '&state=publish';
+    const url = globalAppConfig.bridgeUrl + 'datacite/dois';
 
     const cee: any = document.querySelector('cedar-embeddable-editor');
     const meta = cee.currentMetadata;
-    const body = meta;
+    const body = { sourceArtifactId: resourceSelector(this.sourceArtifactId ?? ''), state: 'publish', metadata: meta };
 
     const httpHeaders = new HttpHeaders({
       'Content-Type': 'application/json',

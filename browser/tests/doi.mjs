@@ -25,19 +25,19 @@ const upstreamFailure = (statusCode, message, parameters = {}) => ({
   errorReasonKey: null, message, parameters, objects: {},
 });
 
-// The bridge answers the opening GET at doi-form and the action's POST at create-doi. Each request it
+// The bridge answers the opening GET at doi-form and the action's POST at dois. Each request it
 // receives is kept, with the body an action sends, so a test can say what the page asked for.
 export async function openWith(page, open, act = () => [500, {}]) {
   const requests = [];
   const kept = (answer) => (request) => {
     const query = new URL(request.url()).searchParams;
-    requests.push({ method: request.method(), state: query.get('state'), id: query.get('source_artifact_id'),
-      body: request.method() === 'POST' ? request.postDataJSON() : undefined });
+    const body = request.method() === 'POST' ? request.postDataJSON() : undefined;
+    requests.push({ method: request.method(), state: body?.state, id: body?.sourceArtifactId ?? query.get('source_artifact_id'), body });
     return answer();
   };
   await signedIn(page, {
     'datacite/doi-form': kept(open),
-    'datacite/create-doi': kept(act),
+    'datacite/dois': kept(act),
   });
   // Authentication completes after page.goto. Wait for the opening read to settle before the
   // form's render assertion starts its own deadline; response() also settles for network failures.
@@ -84,7 +84,7 @@ export async function answered(page, action, outcome) {
 /** Open the DOI form and take `action`, which the bridge holds unanswered until the test ends. */
 export async function pending(page, action) {
   await form(page);
-  await page.route('**/datacite/create-doi?**', (route) =>
+  await page.route('**/datacite/dois', (route) =>
     route.request().method() === 'POST' ? new Promise(() => {}) : route.fallback());
   await page.getByRole('button', { name: action, exact: true }).click();
   await expect(page.locator('.notify-progress')).toBeInViewport({ ratio: 1 });
