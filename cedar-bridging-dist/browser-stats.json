@@ -2822,7 +2822,7 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/IdentifierPolicy.js": {
-      "bytes": 7173,
+      "bytes": 7368,
       "imports": [],
       "format": "esm"
     },
@@ -2864,7 +2864,7 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/RegexPolicy.js": {
-      "bytes": 6083,
+      "bytes": 6946,
       "imports": [],
       "format": "esm"
     },
@@ -9164,7 +9164,7 @@
       "imports": []
     },
     "src/app/modules/shared/components/doi-requester/doi-requester.component.ts": {
-      "bytes": 10173,
+      "bytes": 10145,
       "imports": [
         {
           "path": "src/app/resource-address.ts",
@@ -9234,7 +9234,7 @@
       "imports": []
     },
     "src/app/modules/shared/components/doi-saver/doi-saver.component.ts": {
-      "bytes": 10180,
+      "bytes": 10152,
       "imports": [
         {
           "path": "src/app/resource-address.ts",
@@ -9833,7 +9833,7 @@
       "bytes": 292,
       "ng-component": true
     },
-    "main-35VZL44B.js": {
+    "main-6XDZFQDP.js": {
       "imports": [],
       "exports": [],
       "entryPoint": "src/main.ts",
@@ -10394,10 +10394,10 @@
           "bytesInOutput": 852
         },
         "src/app/modules/shared/components/doi-requester/doi-requester.component.ts": {
-          "bytesInOutput": 4638
+          "bytesInOutput": 4623
         },
         "src/app/modules/shared/components/doi-saver/doi-saver.component.ts": {
-          "bytesInOutput": 4670
+          "bytesInOutput": 4655
         },
         "src/app/modules/shared/components/header/header.component.ts": {
           "bytesInOutput": 1895
@@ -10448,7 +10448,7 @@
           "bytesInOutput": 104
         }
       },
-      "bytes": 592015
+      "bytes": 591985
     },
     "media/1df1ae79b14180fb1e9284310583ca4c17a861328a726b82068e0ab3ba586458-Z72STTMG.woff2": {
       "imports": [],
