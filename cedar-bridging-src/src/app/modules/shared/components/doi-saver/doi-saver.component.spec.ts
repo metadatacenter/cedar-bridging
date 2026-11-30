@@ -73,10 +73,9 @@ describe('DoiSaverComponent request', () => {
     expect(request.request.method).toBe('POST');
     // The browser suite pins the compact address a configured deployment gives; here none is configured.
     const url = new URL(request.request.url);
-    expect(url.origin + url.pathname).toBe('https://bridge.test/datacite/create-doi');
-    expect(url.searchParams.get('source_artifact_id')).toBe(resourceSelector(source));
-    expect(url.searchParams.get('state')).toBe('draft');
-    expect(request.request.body).toEqual(metadata);
+    expect(url.origin + url.pathname).toBe('https://bridge.test/datacite/dois');
+    expect(url.search).toBe('');
+    expect(request.request.body).toEqual({sourceArtifactId: resourceSelector(source), state: 'draft', metadata});
     request.flush({ doiName: '10.82658/9kq4-2zt7' });
     expect(fixture.componentInstance.successMessage).toBe('Draft DOI saved successfully! The DOI is:  10.82658/9kq4-2zt7');
   });
