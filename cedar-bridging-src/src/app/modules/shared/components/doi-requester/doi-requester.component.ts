@@ -16,13 +16,11 @@ import { serverErrorText } from '../../util/server-error';
 export class DoiRequesterComponent implements OnDestroy{
 
   @Input() sourceArtifactId: string = '';
-  // @Input() state: string = '';
 
   /** The notices this component reports, which the page draws in a row under the action buttons. */
   @ViewChild('notices', { static: true }) notices!: TemplateRef<unknown>;
 
   httpPostSubscription = new Subscription();
-  /** Whether the action's request has been sent and not yet answered. */
   private pending = false;
 
   showProgress = false;
