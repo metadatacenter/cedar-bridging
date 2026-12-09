@@ -770,22 +770,6 @@
       ],
       "format": "esm"
     },
-    "node_modules/@angular/cdk/fesm2022/clipboard.mjs": {
-      "bytes": 5392,
-      "imports": [
-        {
-          "path": "node_modules/@angular/core/fesm2022/core.mjs",
-          "kind": "import-statement",
-          "original": "@angular/core"
-        },
-        {
-          "path": "node_modules/@angular/core/fesm2022/core.mjs",
-          "kind": "import-statement",
-          "original": "@angular/core"
-        }
-      ],
-      "format": "esm"
-    },
     "node_modules/@angular/cdk/fesm2022/coercion-private.mjs": {
       "bytes": 223,
       "imports": [
@@ -1780,42 +1764,6 @@
           "path": "node_modules/@angular/core/fesm2022/_untracked-chunk.mjs",
           "kind": "import-statement",
           "original": "./_untracked-chunk.mjs"
-        },
-        {
-          "path": "<runtime>",
-          "kind": "import-statement",
-          "external": true
-        }
-      ],
-      "format": "esm"
-    },
-    "node_modules/@angular/forms/fesm2022/forms.mjs": {
-      "bytes": 168498,
-      "imports": [
-        {
-          "path": "node_modules/@angular/core/fesm2022/core.mjs",
-          "kind": "import-statement",
-          "original": "@angular/core"
-        },
-        {
-          "path": "node_modules/@angular/core/fesm2022/core.mjs",
-          "kind": "import-statement",
-          "original": "@angular/core"
-        },
-        {
-          "path": "node_modules/rxjs/dist/esm/index.js",
-          "kind": "import-statement",
-          "original": "rxjs"
-        },
-        {
-          "path": "node_modules/rxjs/dist/esm/operators/index.js",
-          "kind": "import-statement",
-          "original": "rxjs/operators"
-        },
-        {
-          "path": "node_modules/@angular/common/fesm2022/common.mjs",
-          "kind": "import-statement",
-          "original": "@angular/common"
         },
         {
           "path": "<runtime>",
@@ -2843,7 +2791,7 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/NumericPolicy.js": {
-      "bytes": 4821,
+      "bytes": 4837,
       "imports": [],
       "format": "esm"
     },
@@ -2869,12 +2817,12 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/TextPolicy.js": {
-      "bytes": 3222,
+      "bytes": 3432,
       "imports": [],
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/TimestampPolicy.js": {
-      "bytes": 3438,
+      "bytes": 3560,
       "imports": [],
       "format": "esm"
     },
@@ -9498,7 +9446,7 @@
       "format": "esm"
     },
     "src/app/modules/shared/shared.module.ts": {
-      "bytes": 1617,
+      "bytes": 1347,
       "imports": [
         {
           "path": "src/app/modules/shared/directives/cedar-icon.directive.ts",
@@ -9514,11 +9462,6 @@
           "path": "node_modules/@angular/common/fesm2022/common.mjs",
           "kind": "import-statement",
           "original": "@angular/common"
-        },
-        {
-          "path": "node_modules/@angular/forms/fesm2022/forms.mjs",
-          "kind": "import-statement",
-          "original": "@angular/forms"
         },
         {
           "path": "node_modules/@angular/router/fesm2022/router.mjs",
@@ -9544,11 +9487,6 @@
           "path": "src/app/modules/shared/components/header/header.component.ts",
           "kind": "import-statement",
           "original": "./components/header/header.component"
-        },
-        {
-          "path": "node_modules/@angular/cdk/fesm2022/clipboard.mjs",
-          "kind": "import-statement",
-          "original": "@angular/cdk/clipboard"
         },
         {
           "path": "src/app/modules/shared/components/doi-requester/doi-requester.component.ts",
@@ -9833,7 +9771,7 @@
       "bytes": 292,
       "ng-component": true
     },
-    "main-2ABAKVQP.js": {
+    "main-EGF5IVXL.js": {
       "imports": [],
       "exports": [],
       "entryPoint": "src/main.ts",
@@ -9869,7 +9807,7 @@
           "bytesInOutput": 4378
         },
         "node_modules/@angular/cdk/fesm2022/_overlay-module-chunk.mjs": {
-          "bytesInOutput": 36749
+          "bytesInOutput": 36750
         },
         "node_modules/@angular/cdk/fesm2022/_passive-listeners-chunk.mjs": {
           "bytesInOutput": 214
@@ -9896,9 +9834,6 @@
           "bytesInOutput": 0
         },
         "node_modules/@angular/cdk/fesm2022/bidi.mjs": {
-          "bytesInOutput": 133
-        },
-        "node_modules/@angular/cdk/fesm2022/clipboard.mjs": {
           "bytesInOutput": 133
         },
         "node_modules/@angular/cdk/fesm2022/coercion.mjs": {
@@ -9941,31 +9876,31 @@
           "bytesInOutput": 646
         },
         "node_modules/@angular/common/fesm2022/common.mjs": {
-          "bytesInOutput": 1261
+          "bytesInOutput": 1263
         },
         "node_modules/@angular/common/fesm2022/http.mjs": {
           "bytesInOutput": 0
         },
         "node_modules/@angular/core/fesm2022/_debug_node-chunk.mjs": {
-          "bytesInOutput": 95818
+          "bytesInOutput": 95788
         },
         "node_modules/@angular/core/fesm2022/_effect-chunk.mjs": {
-          "bytesInOutput": 4365
+          "bytesInOutput": 4368
         },
         "node_modules/@angular/core/fesm2022/_not_found-chunk.mjs": {
           "bytesInOutput": 170
         },
         "node_modules/@angular/core/fesm2022/_pending_tasks-chunk.mjs": {
-          "bytesInOutput": 26546
+          "bytesInOutput": 26536
         },
         "node_modules/@angular/core/fesm2022/_resource-chunk.mjs": {
           "bytesInOutput": 429
         },
         "node_modules/@angular/core/fesm2022/_untracked-chunk.mjs": {
-          "bytesInOutput": 853
+          "bytesInOutput": 854
         },
         "node_modules/@angular/core/fesm2022/core.mjs": {
-          "bytesInOutput": 6828
+          "bytesInOutput": 6829
         },
         "node_modules/@angular/core/fesm2022/primitives-di.mjs": {
           "bytesInOutput": 0
@@ -9975,9 +9910,6 @@
         },
         "node_modules/@angular/core/fesm2022/rxjs-interop.mjs": {
           "bytesInOutput": 137
-        },
-        "node_modules/@angular/forms/fesm2022/forms.mjs": {
-          "bytesInOutput": 747
         },
         "node_modules/@angular/material/fesm2022/_animation-chunk.mjs": {
           "bytesInOutput": 287
@@ -10010,7 +9942,7 @@
           "bytesInOutput": 6063
         },
         "node_modules/@angular/material/fesm2022/menu.mjs": {
-          "bytesInOutput": 24930
+          "bytesInOutput": 24931
         },
         "node_modules/@angular/material/fesm2022/progress-spinner.mjs": {
           "bytesInOutput": 9533
@@ -10028,7 +9960,7 @@
           "bytesInOutput": 1220
         },
         "node_modules/@angular/router/fesm2022/_router-chunk.mjs": {
-          "bytesInOutput": 73420
+          "bytesInOutput": 73431
         },
         "node_modules/@angular/router/fesm2022/_router_module-chunk.mjs": {
           "bytesInOutput": 11482
@@ -10037,7 +9969,7 @@
           "bytesInOutput": 0
         },
         "node_modules/@ngx-translate/core/fesm2022/ngx-translate-core.mjs": {
-          "bytesInOutput": 17750
+          "bytesInOutput": 17754
         },
         "node_modules/@ngx-translate/http-loader/fesm2022/ngx-translate-http-loader.mjs": {
           "bytesInOutput": 1804
@@ -10055,7 +9987,7 @@
           "bytesInOutput": 3403
         },
         "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/NumericPolicy.js": {
-          "bytesInOutput": 2337
+          "bytesInOutput": 2348
         },
         "node_modules/cedar-model-typescript-library/esm/policy.js": {
           "bytesInOutput": 0
@@ -10415,7 +10347,7 @@
           "bytesInOutput": 872
         },
         "src/app/modules/shared/shared.module.ts": {
-          "bytesInOutput": 188
+          "bytesInOutput": 173
         },
         "src/app/modules/shared/util/server-error.ts": {
           "bytesInOutput": 679
@@ -10448,7 +10380,7 @@
           "bytesInOutput": 104
         }
       },
-      "bytes": 592282
+      "bytes": 591383
     },
     "media/1df1ae79b14180fb1e9284310583ca4c17a861328a726b82068e0ab3ba586458-Z72STTMG.woff2": {
       "imports": [],
