@@ -92,7 +92,7 @@ function keycloak(route, keycloakUrl) {
 function terminology(route) {
   const request = route.request();
   if (request.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors(request) });
-  const classes = request.postDataJSON()?.parameterObject?.valueConstraints?.classes ?? [];
+  const classes = request.postDataJSON()?.valueConstraints?.classes ?? [];
   const collection = classes.map((term) => ({
     '@id': term.uri, id: term.uri, type: term.type, prefLabel: term.prefLabel ?? term.label,
     notation: {}, definition: '', source: term.source,
