@@ -21,7 +21,6 @@ export class DoiSaverComponent implements OnDestroy{
   @ViewChild('notices', { static: true }) notices!: TemplateRef<unknown>;
 
   httpPostSubscription = new Subscription();
-  /** Whether the action's request has been sent and not yet answered. */
   private pending = false;
 
   showProgress = false;
@@ -76,7 +75,6 @@ export class DoiSaverComponent implements OnDestroy{
   private httpRequest(): Observable<any> {
     const url = globalAppConfig.bridgeUrl + 'datacite/dois';
 
-    //TODO: how to get the datacite instance metadata?
     const cee: any = document.querySelector('cedar-embeddable-editor');
     const meta = cee.currentMetadata;
     const body = { sourceArtifactId: resourceSelector(this.sourceArtifactId ?? ''), state: 'draft', metadata: meta };

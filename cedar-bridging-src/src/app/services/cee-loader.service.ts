@@ -1,7 +1,7 @@
 import { Injectable, inject } from '@angular/core';
 import { DOCUMENT } from '@angular/common';
 
-/** Load the standalone editor only when a route or preview needs it. */
+/** Load the standalone editor only when a route needs it. */
 @Injectable({ providedIn: 'root' })
 export class CeeLoader {
   private readonly document = inject(DOCUMENT);
