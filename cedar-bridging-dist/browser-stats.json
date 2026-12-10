@@ -2770,12 +2770,12 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/IdentifierPolicy.js": {
-      "bytes": 7368,
+      "bytes": 7845,
       "imports": [],
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/JsonSourcePolicy.js": {
-      "bytes": 10587,
+      "bytes": 12036,
       "imports": [
         {
           "path": "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/NumericPolicy.js",
@@ -8736,7 +8736,7 @@
       "format": "esm"
     },
     "src/app/guard/auth.guard.ts": {
-      "bytes": 1548,
+      "bytes": 1262,
       "imports": [
         {
           "path": "node_modules/@angular/core/fesm2022/core.mjs",
@@ -9001,7 +9001,7 @@
       "format": "esm"
     },
     "src/app/modules/shared/components/base/cedar-base.component.ts": {
-      "bytes": 3248,
+      "bytes": 3060,
       "imports": [
         {
           "path": "node_modules/@angular/core/fesm2022/core.mjs",
@@ -9112,7 +9112,7 @@
       "imports": []
     },
     "src/app/modules/shared/components/doi-requester/doi-requester.component.ts": {
-      "bytes": 10145,
+      "bytes": 10065,
       "imports": [
         {
           "path": "src/app/resource-address.ts",
@@ -9182,7 +9182,7 @@
       "imports": []
     },
     "src/app/modules/shared/components/doi-saver/doi-saver.component.ts": {
-      "bytes": 10152,
+      "bytes": 10013,
       "imports": [
         {
           "path": "src/app/resource-address.ts",
@@ -9569,7 +9569,7 @@
       "format": "esm"
     },
     "src/app/services/cee-loader.service.ts": {
-      "bytes": 1760,
+      "bytes": 1749,
       "imports": [
         {
           "path": "node_modules/@angular/core/fesm2022/core.mjs",
@@ -9680,7 +9680,7 @@
       "format": "esm"
     },
     "src/styles.scss": {
-      "bytes": 30174,
+      "bytes": 30094,
       "imports": [
         {
           "path": "node_modules/@org.metadatacenter/cedar-design-tokens/dist/custom-properties.css",
@@ -9771,7 +9771,7 @@
       "bytes": 292,
       "ng-component": true
     },
-    "main-EGF5IVXL.js": {
+    "main-K7I65IDA.js": {
       "imports": [],
       "exports": [],
       "entryPoint": "src/main.ts",
@@ -9984,7 +9984,7 @@
           "bytesInOutput": 1679
         },
         "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/JsonSourcePolicy.js": {
-          "bytesInOutput": 3403
+          "bytesInOutput": 3986
         },
         "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/NumericPolicy.js": {
           "bytesInOutput": 2348
@@ -10380,7 +10380,7 @@
           "bytesInOutput": 104
         }
       },
-      "bytes": 591383
+      "bytes": 591966
     },
     "media/1df1ae79b14180fb1e9284310583ca4c17a861328a726b82068e0ab3ba586458-Z72STTMG.woff2": {
       "imports": [],
