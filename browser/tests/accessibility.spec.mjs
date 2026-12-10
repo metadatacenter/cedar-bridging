@@ -32,19 +32,25 @@ const LABEL_IN_NAME = 'label-content-name-mismatch';
  */
 async function still(page) {
   await page.evaluate(async () => {
+    await document.fonts.ready;
     const frame = () => new Promise((resolve) => requestAnimationFrame(resolve));
-    for (let attempts = 0; attempts < 20; attempts++) {
-      await frame();
-      await frame();
+    const activeAnimations = () => {
       const roots = [document];
       for (const element of document.querySelectorAll('*')) if (element.shadowRoot) roots.push(element.shadowRoot);
-      const running = roots
+      return roots
         .flatMap((root) => root.getAnimations())
         .filter((animation) => animation.playState === 'running' && animation.effect?.getTiming().iterations !== Infinity);
-      if (!running.length) break;
-      await Promise.all(running.map((animation) => animation.finished.catch(() => undefined)));
+    };
+    for (let attempts = 0; attempts < 20; attempts++) {
+      const xBefore = window.scrollX;
+      const yBefore = window.scrollY;
+      await frame();
+      await frame();
+      const running = activeAnimations();
+      const settledScroll = window.scrollX === xBefore && window.scrollY === yBefore;
+      if (!running.length && settledScroll) break;
+      if (running.length) await Promise.all(running.map((animation) => animation.finished.catch(() => undefined)));
     }
-    await document.fonts.ready;
   });
 }
 
