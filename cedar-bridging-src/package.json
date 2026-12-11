@@ -32,8 +32,8 @@
     "@ngx-translate/http-loader": "^18.1.0",
     "cedar-embeddable-editor": "npm:@org.metadatacenter/cedar-embeddable-editor@2.0.46-dev.20261210.a90c36b",
     "cedar-model-typescript-library": "npm:@org.metadatacenter/cedar-model-typescript-library@1.0.37-dev.20261210.c47bc62",
-    "keycloak-angular": "^13.0.0",
-    "keycloak-js": "^21.0.1",
+    "keycloak-angular": "^22.0.0",
+    "keycloak-js": "26.2.5",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "^0.16.3"
@@ -49,12 +49,5 @@
     "playwright": "^1.63.0",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2"
-  },
-  "overrides": {
-    "keycloak-angular": {
-      "@angular/core": "$@angular/core",
-      "@angular/common": "$@angular/common",
-      "@angular/router": "$@angular/router"
-    }
   }
 }

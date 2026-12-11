@@ -44,10 +44,6 @@
               "src/styles.scss"
             ],
             "scripts": [],
-            "allowedCommonJsDependencies": [
-              "base64-js",
-              "js-sha256"
-            ],
             "browser": "src/main.ts"
           },
           "configurations": {
