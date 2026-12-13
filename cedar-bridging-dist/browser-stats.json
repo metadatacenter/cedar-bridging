@@ -2703,7 +2703,7 @@
       ]
     },
     "node_modules/@org.metadatacenter/cedar-design-tokens/dist/icon-contract.css": {
-      "bytes": 1142,
+      "bytes": 1429,
       "imports": []
     },
     "node_modules/@org.metadatacenter/cedar-design-tokens/dist/icons.js": {
@@ -9691,7 +9691,7 @@
       "format": "esm"
     },
     "src/styles.scss": {
-      "bytes": 30094,
+      "bytes": 29833,
       "imports": [
         {
           "path": "node_modules/@org.metadatacenter/cedar-design-tokens/dist/custom-properties.css",
@@ -10584,7 +10584,7 @@
       },
       "bytes": 35876
     },
-    "styles-IWEIK7SC.css": {
+    "styles-RJTWR47K.css": {
       "imports": [
         {
           "path": "media/83572c3ab2cc39e33fb02c9050652e82eb00351564f8fa1581b586372934a754-PRJ7OQMU.woff2",
@@ -10658,13 +10658,13 @@
           "bytesInOutput": 3936
         },
         "node_modules/@org.metadatacenter/cedar-design-tokens/dist/icon-contract.css": {
-          "bytesInOutput": 1049
+          "bytesInOutput": 1292
         },
         "src/styles.scss": {
-          "bytesInOutput": 27794
+          "bytesInOutput": 27729
         }
       },
-      "bytes": 34751
+      "bytes": 34929
     }
   }
 }
