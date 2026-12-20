@@ -2897,7 +2897,7 @@
       "imports": []
     },
     "node_modules/@org.metadatacenter/cedar-design-tokens/dist/icons.js": {
-      "bytes": 25562,
+      "bytes": 26001,
       "imports": [],
       "format": "esm"
     },
@@ -2939,7 +2939,7 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/model/cedar/validation/generated/constraint-links.js": {
-      "bytes": 6099,
+      "bytes": 5700,
       "imports": [
         {
           "path": "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/model/cedar/validation/SchemaFormats.js",
@@ -3012,7 +3012,7 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/ValidationPolicy.js": {
-      "bytes": 3334,
+      "bytes": 3365,
       "imports": [],
       "format": "esm"
     },
@@ -9719,7 +9719,7 @@
       "format": "esm"
     },
     "src/app/resource-address.ts": {
-      "bytes": 1862,
+      "bytes": 1880,
       "imports": [],
       "format": "esm"
     },
@@ -9993,7 +9993,7 @@
       "bytes": 292,
       "ng-component": true
     },
-    "main-QJX6JDGH.js": {
+    "main-QEZDX5T7.js": {
       "imports": [
         {
           "path": "chunk-YEWEO3AL.js",
@@ -10215,7 +10215,7 @@
           "bytesInOutput": 1804
         },
         "node_modules/@org.metadatacenter/cedar-design-tokens/dist/icons.js": {
-          "bytesInOutput": 23123
+          "bytesInOutput": 23505
         },
         "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/io/writer/yaml/JavaPlainDecimal.js": {
           "bytesInOutput": 1679
@@ -10590,7 +10590,7 @@
           "bytesInOutput": 679
         },
         "src/app/resource-address.ts": {
-          "bytesInOutput": 347
+          "bytesInOutput": 365
         },
         "src/app/services/app-config.service.ts": {
           "bytesInOutput": 311
@@ -10617,7 +10617,7 @@
           "bytesInOutput": 104
         }
       },
-      "bytes": 588401
+      "bytes": 588801
     },
     "media/1df1ae79b14180fb1e9284310583ca4c17a861328a726b82068e0ab3ba586458-Z72STTMG.woff2": {
       "imports": [],
