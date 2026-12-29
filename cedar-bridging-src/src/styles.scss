@@ -72,16 +72,17 @@ body {
   flex-direction: row;
   justify-content: left;
   flex-wrap: wrap;
+  align-items: stretch;
 
   .dash-card {
     cursor: pointer;
     margin: tokens.$space-1;
     width: 300px;
-    height: 120px;
+    min-height: calc(3 * var(--cedar-control-height-default) + var(--cedar-space-3));
   }
 }
 
-button:focus-visible, a:focus-visible { outline: var(--cedar-focus-ring-width) solid var(--cedar-color-primary); outline-offset: var(--cedar-focus-ring-offset); }
+button:focus-visible, a:focus-visible { @include controls.focus-ring; }
 
 .mat-toolbar.mat-primary :focus-visible { outline-color: var(--cedar-color-on-primary); }
 

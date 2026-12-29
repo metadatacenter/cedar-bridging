@@ -1,14 +1,6 @@
 {
   "schema": 1,
-  "findings": {
-    "cdf2ae909058149e415e": {
-      "file": "cedar-bridging-src/src/styles.scss",
-      "rule": "geometry",
-      "property": "height",
-      "value": "120px",
-      "count": 1
-    }
-  },
+  "findings": {},
   "exceptions": {},
   "policy": 4
 }
