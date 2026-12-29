@@ -2939,7 +2939,7 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/model/cedar/validation/generated/constraint-links.js": {
-      "bytes": 5740,
+      "bytes": 5738,
       "imports": [
         {
           "path": "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/model/cedar/validation/SchemaFormats.js",
@@ -2955,7 +2955,7 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/IdentifierPolicy.js": {
-      "bytes": 10120,
+      "bytes": 10090,
       "imports": [],
       "format": "esm"
     },
@@ -2980,9 +2980,25 @@
       "imports": [],
       "format": "esm"
     },
-    "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/RegexChecks.js": {
-      "bytes": 4025,
+    "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/PatternMatcher.js": {
+      "bytes": 27426,
       "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/RegexChecks.js": {
+      "bytes": 3631,
+      "imports": [
+        {
+          "path": "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/PatternMatcher.js",
+          "kind": "import-statement",
+          "original": "./PatternMatcher.js"
+        },
         {
           "path": "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/RegexPolicy.js",
           "kind": "import-statement",
@@ -2997,8 +3013,14 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/RegexPolicy.js": {
-      "bytes": 7262,
-      "imports": [],
+      "bytes": 1307,
+      "imports": [
+        {
+          "path": "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/PatternMatcher.js",
+          "kind": "import-statement",
+          "original": "./PatternMatcher.js"
+        }
+      ],
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/TextPolicy.js": {
@@ -3033,7 +3055,7 @@
       "format": "esm"
     },
     "node_modules/cedar-model-typescript-library/esm/policy.js": {
-      "bytes": 972,
+      "bytes": 951,
       "imports": [
         {
           "path": "node_modules/cedar-model-typescript-library/esm/org/metadatacenter/policy/TextPolicy.js",
@@ -8968,7 +8990,7 @@
       "format": "esm"
     },
     "src/app/init/keycloak-init.factory.ts": {
-      "bytes": 892,
+      "bytes": 2362,
       "imports": [
         {
           "path": "src/environments/global-app-config.ts",
@@ -9051,11 +9073,11 @@
       "format": "esm"
     },
     "src/app/modules/doi/pages/datacite-create-instance/datacite-create-instance.component.scss": {
-      "bytes": 1085,
+      "bytes": 1195,
       "imports": []
     },
     "src/app/modules/doi/pages/datacite-create-instance/datacite-create-instance.component.ts": {
-      "bytes": 9556,
+      "bytes": 9666,
       "imports": [
         {
           "path": "src/app/services/cee-loader.service.ts",
@@ -9871,7 +9893,7 @@
       "format": "esm"
     },
     "src/styles.scss": {
-      "bytes": 29833,
+      "bytes": 30083,
       "imports": [
         {
           "path": "node_modules/@org.metadatacenter/cedar-design-tokens/dist/custom-properties.css",
@@ -9953,14 +9975,14 @@
       "bytes": 0,
       "ng-component": true
     },
-    "datacite-create-instance.component-JRYXATRQ.css": {
+    "datacite-create-instance.component-V3CPTWDQ.css": {
       "imports": [],
       "inputs": {
         "src/app/modules/doi/pages/datacite-create-instance/datacite-create-instance.component.scss": {
-          "bytesInOutput": 966
+          "bytesInOutput": 1076
         }
       },
-      "bytes": 967,
+      "bytes": 1077,
       "ng-component": true
     },
     "doi-requester.component-UGAY4DVD.css": {
@@ -9993,7 +10015,7 @@
       "bytes": 292,
       "ng-component": true
     },
-    "main-SX2WFOWV.js": {
+    "main-L6PO7S4H.js": {
       "imports": [
         {
           "path": "chunk-YEWEO3AL.js",
@@ -10539,7 +10561,7 @@
           "bytesInOutput": 488
         },
         "src/app/init/keycloak-init.factory.ts": {
-          "bytesInOutput": 420
+          "bytesInOutput": 982
         },
         "src/app/modules/doi/doi-routing.module.ts": {
           "bytesInOutput": 252
@@ -10548,7 +10570,7 @@
           "bytesInOutput": 167
         },
         "src/app/modules/doi/pages/datacite-create-instance/datacite-create-instance.component.ts": {
-          "bytesInOutput": 4387
+          "bytesInOutput": 4497
         },
         "src/app/modules/material-module.ts": {
           "bytesInOutput": 176
@@ -10617,7 +10639,7 @@
           "bytesInOutput": 104
         }
       },
-      "bytes": 588343
+      "bytes": 589015
     },
     "media/1df1ae79b14180fb1e9284310583ca4c17a861328a726b82068e0ab3ba586458-Z72STTMG.woff2": {
       "imports": [],
@@ -10773,7 +10795,7 @@
       },
       "bytes": 36588
     },
-    "styles-RJTWR47K.css": {
+    "styles-BLPYTK6J.css": {
       "imports": [
         {
           "path": "media/83572c3ab2cc39e33fb02c9050652e82eb00351564f8fa1581b586372934a754-PRJ7OQMU.woff2",
@@ -10850,10 +10872,10 @@
           "bytesInOutput": 1292
         },
         "src/styles.scss": {
-          "bytesInOutput": 27729
+          "bytesInOutput": 27967
         }
       },
-      "bytes": 34929
+      "bytes": 35167
     }
   }
 }
