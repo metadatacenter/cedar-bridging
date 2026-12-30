@@ -305,14 +305,6 @@ const noticeStates = Object.keys(ACTIONS).flatMap((action) => ['success', 'an er
  * element matches, the text the element starts with, and the value measured.
  */
 const SETTLED = [
-  {
-    rule: 'aria-valid-attr-value',
-    target: 'button[aria-label="User"]',
-    text: '',
-    states: menuStates,
-    measured: 'menu #mat-menu-panel-0',
-    reason: "axe cannot tell whether a popup button's aria-controls names its popup. The User button names its open menu.",
-  },
   menuItem('CEDAR', menuStates.filter((state) => !['hovered menu item', 'focused menu item'].includes(state)), '5.30:1'),
   menuItem('CEDAR', ['focused menu item'], '4.89:1', ' under the keyboard focus tint'),
   menuItem('CEDAR', ['hovered menu item'], '4.91:1', ' under the hover tint'),
