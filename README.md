@@ -1,48 +1,48 @@
-
 # CEDAR Bridging
 
-CEDAR Bridging, the frontend application designed for requesting Digital Object Identifiers (DOIs) for templates and instances. It empowers users to fill out CEDAR DataCite templates, supplying essential details about templates or instances to generate DOIs. This component is an essential part of the comprehensive CEDAR application. CEDAR documentation is at [metadatacenter.org](https://metadatacenter.org/).
+[![CI](https://github.com/metadatacenter/cedar-bridging/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/metadatacenter/cedar-bridging/actions/workflows/ci.yml)
 
-## Features
+CEDAR Bridging is the Angular frontend application for requesting Digital Object Identifiers (DOIs)
+for CEDAR templates and metadata instances. It embeds the
+[CEDAR Embeddable Editor](https://github.com/metadatacenter/cedar-embeddable-editor) (CEE) to render
+CEDAR DataCite templates, supports resuming saved DOI drafts, and runs on port 4340 in local
+development. General CEDAR documentation is at
+[metadatacenter.org](https://metadatacenter.org/) and
+[CEDAR Documentation](https://metadatacenter.readthedocs.io/en/latest/).
 
-**User-Friendly Interface:**  
-CEDAR Bridging integrates the [Cedar Embeddable Editor](https://github.com/metadatacenter/cedar-embeddable-editor)(CEE) to render the CEDAR DataCite templates. The image below showcases the initial interface when a user is creating a DOI for a template or instance.
-![Initial Interface](cedar-bridging-dist/assets/images/initial_interface.png)   
+## Repository Layout
 
-If a draft has been previously saved, a notification will appear at the top of the page, allowing users to resume editing the pre-saved metadata.
-![Initial Interface](cedar-bridging-dist/assets/images/draft_DOI_existing_notification.png)
+- `cedar-bridging-src/` — Angular application source (edit and build here)
+- `cedar-bridging-dist/` — Built distribution package populated by releases
+- `browser/` — Playwright browser, accessibility, and layout-resilience tests
 
-## Getting Started
+## Development
 
-First, navigate to the cedar-bridging-src directory:
-```shell
-$ cd <...>/<clone directory>/cedar-bridging/cedar-bridging-src
+Use the Node version pinned in CEDAR's toolchain manifest (currently Node 26.15.1). From a
+configured CEDAR workspace, build, check, and run the frontend stack with `cedarcli`:
+
+```bash
+cedarcli build frontends
+cedarcli test frontends
 ```
 
-### Install Dependencies
+To work on this application directly, navigate to `cedar-bridging-src`:
 
-`npm install --legacy-peer-deps`
+```bash
+cd cedar-bridging-src
+npm ci
+ng serve            # http://localhost:4340/
+ng build            # outputs to dist/
+ng test             # Vitest unit tests in headless Chromium
+```
 
-### Development Server
-
-Run `ng serve` for a dev server. Navigate to `http://localhost:4340/`. The application will automatically reload if you change any of the source files.
-
-### Code Scaffolding
-
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
-
-### Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-### Running Unit Tests
-
-Run `ng test` to execute the unit tests with Vitest in headless Chromium.
+Setup, toolchain, and reactor instructions are maintained in the
+[CEDAR frontend runbook](https://github.com/metadatacenter/cedar-development/blob/develop/ops/FRONTEND-RUNBOOK.md).
 
 ### Running Browser Tests
 
-The browser tests in `../browser` drive the built application in Chromium with Playwright. Run
-`ng build` here, then `npm install` and `npm test` in `../browser`.
+The browser tests in `browser/` drive the built application in Chromium, Firefox, and WebKit with
+Playwright. Run `ng build` in `cedar-bridging-src/`, then `npm ci` and `npm test` in `browser/`.
 
 One of them, `accessibility.spec.mjs`, runs axe-core over every state the others reach: each
 registered surface at both widths, the DOI form after each answer the bridge can give, and one
@@ -60,8 +60,4 @@ field boundaries, icons, focus indicators and selection marks. Its `EXCEPTIONS` 
 
 If you have questions about this repository, please subscribe to the
 [CEDAR Developer Support mailing list](https://mailman.stanford.edu/mailman/listinfo/cedar-developers).
-
 After subscribing, send messages to cedar-developers at lists.stanford.edu.
-
-
-
