@@ -1,7 +1,5 @@
 import {Component, OnInit, ChangeDetectionStrategy} from '@angular/core';
-import {TranslateService} from '@ngx-translate/core';
-import {DatePipe} from '@angular/common';
-import {ActivatedRoute, NavigationExtras, Router, UrlTree} from '@angular/router';
+import {ActivatedRoute, Router} from '@angular/router';
 import {KeycloakService} from "keycloak-angular";
 import {UiService} from "../../../../services/ui.service";
 
@@ -12,86 +10,22 @@ import {UiService} from "../../../../services/ui.service";
 })
 export abstract class CedarBase implements OnInit {
 
-  protected translateService: TranslateService;
-  protected datePipe: DatePipe;
   protected router: Router;
   protected route: ActivatedRoute;
   protected keycloak : KeycloakService;
   protected uiService: UiService;
 
   protected constructor(
-    translateService: TranslateService,
     router: Router,
     route: ActivatedRoute,
     keycloak: KeycloakService,
     uiService: UiService
   ) {
-    this.translateService = translateService;
     this.router = router;
     this.route = route;
     this.keycloak = keycloak;
     this.uiService = uiService;
-    this.datePipe = new DatePipe('en-US');
   }
 
   abstract ngOnInit(): void;
-
-  protected scrollToTop(): void {
-    setTimeout(() => {
-      const id = '#top';
-      const x = document.querySelector(id);
-      if (x) {
-        x.scrollIntoView({behavior: 'smooth', block: 'start', inline: 'nearest'});
-      }
-    });
-  }
-
-  protected scrollToFragmentId() {
-    this.route.fragment.subscribe(fragment => {
-      setTimeout(() => {
-        const element = document.querySelector('#' + fragment);
-        if (element) {
-          element.scrollIntoView({behavior: 'smooth', block: 'start', inline: 'nearest'});
-        }
-      });
-    });
-  }
-
-  protected scrollToId(elementId: string) {
-    const element = document.querySelector('#' + elementId);
-    if (element) {
-      element.scrollIntoView({behavior: 'smooth', block: 'start', inline: 'nearest'});
-    }
-  }
-
-  public formatLongDate(date: Date) {
-    if (date == null) {
-      return '';
-    }
-    return this.datePipe.transform(date, this.translateService.instant('Format.LongDate'));
-  }
-
-  public formatLongDateNoSeconds(date: Date) {
-    if (date == null) {
-      return '';
-    }
-    return this.datePipe.transform(date, this.translateService.instant('Format.LongDateNoSeconds'));
-  }
-
-  public formatShortDate(date: Date) {
-    if (date == null) {
-      return '';
-    }
-    return this.datePipe.transform(date, this.translateService.instant('Format.ShortDate'));
-  }
-
-  protected navigateByUrlDone(url: string | UrlTree, extras?: NavigationExtras): void {
-    this.router.navigateByUrl(url, extras).then(_ => {
-    });
-  }
-
-  protected navigateByUrlThen(url: string | UrlTree, extras?: NavigationExtras): Promise<boolean> {
-    return this.router.navigateByUrl(url, extras);
-  }
-
 }

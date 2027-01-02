@@ -1,5 +1,4 @@
 import {Component, Input, OnInit, ChangeDetectionStrategy} from '@angular/core';
-import {TranslateService} from '@ngx-translate/core';
 import {ActivatedRoute, Router} from '@angular/router';
 import {KeycloakService} from "keycloak-angular";
 import {UiService} from "../../../../services/ui.service";
@@ -22,13 +21,12 @@ export class HeaderComponent extends CedarBase implements OnInit {
   }
 
   constructor(
-    translateService: TranslateService,
     router: Router,
     route: ActivatedRoute,
     keycloak: KeycloakService,
     uiService: UiService
   ) {
-    super(translateService, router, route, keycloak, uiService);
+    super(router, route, keycloak, uiService);
   }
 
   openCEDARPage() {

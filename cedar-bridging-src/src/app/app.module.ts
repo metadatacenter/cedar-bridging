@@ -8,8 +8,6 @@ import {SharedModule} from "./modules/shared";
 import {DoiModule} from "./modules/doi/doi.module";
 import {MaterialModule} from "./modules/material-module";
 import {provideHttpClient, withInterceptors, withInterceptorsFromDi, withXhr} from "@angular/common/http";
-import {provideTranslateService} from "@ngx-translate/core";
-import {provideTranslateHttpLoader} from "@ngx-translate/http-loader";
 import {initializeKeycloak} from "./init/keycloak-init.factory";
 import {KeycloakAngularModule, KeycloakService} from "keycloak-angular";
 import {AppConfigService} from "./services/app-config.service";
@@ -37,7 +35,6 @@ const appInitializerFn = (appConfig: AppConfigService) => {
   ],
   providers: [
     provideHttpClient(withXhr(), withInterceptors([exactJsonInterceptor]), withInterceptorsFromDi()),
-    provideTranslateService({loader: provideTranslateHttpLoader()}),
     AppConfigService,
     {
       provide: APP_INITIALIZER,

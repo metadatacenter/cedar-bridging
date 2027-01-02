@@ -3,7 +3,6 @@ import { resourceSelector } from "../../../../resource-address";
 import {inject, Component, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {ActivatedRoute, Router} from '@angular/router';
 import {CedarPageComponent} from '../../../shared/components/base/cedar-page-component.component';
-import {TranslateService} from '@ngx-translate/core';
 import {HttpClient, HttpResponse} from '@angular/common/http';
 import {UiService} from '../../../../services/ui.service';
 import {KeycloakService} from "keycloak-angular";
@@ -33,14 +32,13 @@ export class DataciteCreateInstanceComponent extends CedarPageComponent implemen
   public existingDataCiteMetadata: object | null = null;
 
   constructor(
-    translateService: TranslateService,
     router: Router,
     route: ActivatedRoute,
     keycloak: KeycloakService,
     uiService: UiService,
     private http: HttpClient
   ) {
-    super(translateService, router, route, keycloak, uiService);
+    super(router, route, keycloak, uiService);
   }
 
 

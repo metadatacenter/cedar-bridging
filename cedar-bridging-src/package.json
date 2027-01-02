@@ -28,8 +28,6 @@
     "@angular/material": "22.3.6",
     "@angular/platform-browser": "^22.3.0",
     "@angular/router": "^22.3.0",
-    "@ngx-translate/core": "^18.2.0",
-    "@ngx-translate/http-loader": "^18.2.0",
     "cedar-embeddable-editor": "npm:@org.metadatacenter/cedar-embeddable-editor@2.0.55-dev.20270101.17ad79b",
     "cedar-model-typescript-library": "npm:@org.metadatacenter/cedar-model-typescript-library@1.0.43-dev.20270101.3f084ae",
     "keycloak-angular": "^22.0.0",

@@ -2,7 +2,6 @@ import {CedarIconDirective} from './directives/cedar-icon.directive';
 import {NgModule} from '@angular/core';
 import {CommonModule} from '@angular/common';
 import {RouterModule} from '@angular/router';
-import {TranslatePipe} from '@ngx-translate/core';
 import {DashboardComponent} from './pages/dashboard/dashboard.component';
 import {MaterialModule} from '../../modules/material-module';
 import {HeaderComponent} from "./components/header/header.component";
@@ -17,7 +16,6 @@ import {ScrollIntoViewDirective} from './directives/scroll-into-view.directive';
     ScrollIntoViewDirective,
     CommonModule,
     RouterModule,
-    TranslatePipe,
     MaterialModule,
   ],
   declarations: [
@@ -31,7 +29,6 @@ import {ScrollIntoViewDirective} from './directives/scroll-into-view.directive';
     CedarIconDirective,
     CommonModule,
     RouterModule,
-    TranslatePipe,
     HeaderComponent,
     DoiRequesterComponent,
     CancelComponent,

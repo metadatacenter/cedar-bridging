@@ -31,7 +31,6 @@
             "assets": [
               "src/favicon.ico",
               "src/assets/data/appConfig.json",
-              "src/assets/i18n",
               "src/assets/silent-check-sso.html",
               {
                 "glob": "cedar-embeddable-editor.host-fonts.js",
